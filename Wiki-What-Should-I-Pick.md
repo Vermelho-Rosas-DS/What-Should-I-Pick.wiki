@@ -31,12 +31,12 @@ git reset --hard origin/develop
 As _branches_ deverão seguir uma nomenclatura ditada pela regra:
 `<tipo-da-issue>/<atividade-da-branch>` mas escrito em inglês.
 
-O <tipo-da-issue> poderá ter três valores possíveis:
+O `<tipo-da-issue>` poderá ter três valores possíveis:
 1. `feat` para _issues_ de criação de novas funcionalidades (a issue tem a label _enhancement_)
 2. `fix` para _issues_ de correção de bug (a issue tem a label _bug_)
 3. `docs` para _issues_ de documentação (a issue tem a label _documentation_)
 
-A <atividade-da-branch> basicamente é a descrição da atividade feita na _issue_ escrito em inglês e separando as palavras com hífen (-). Por exemplo, para a issue: _Criar model Spell_, um exemplo válido seria `create-model-spell`.
+A `<atividade-da-branch>` basicamente é a descrição da atividade feita na _issue_ escrito em inglês e separando as palavras com hífen (-). Por exemplo, para a issue: _Criar model Spell_, um exemplo válido seria `create-model-spell`.
 
 Ou seja, deverá ser criada a _branch_ com o comando
 ```bash
@@ -58,8 +58,9 @@ Supondo que se alterou os arquivos `app/models/champion.rb` e `app/controllers/c
 ##### Adicionar alterações
 
 ```bash
-git add app/models/champion.rb app/controllers/champions_controller.rb
+git add file1 file2 file3 ... fileN
 ```
+> Exemplo: `git add app/models/champion.rb app/controllers/champions_controller.rb`
 
 Após adicionar as alterações, você deverá criar o _commit_ (novo _checkpoint_ no histórico do repositório).
 
