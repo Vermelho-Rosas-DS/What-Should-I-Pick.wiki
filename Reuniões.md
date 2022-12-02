@@ -14,6 +14,8 @@
 2. Victor Gonçalves
 3. Iderlan
 4. Pedro
+5. Gabriel
+6. Victor Costa
 
 ### Objetivos
 
