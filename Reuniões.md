@@ -20,3 +20,7 @@
 ### Objetivos
 
 Tornar claro aos cavaleiros como deverá ser feita as contribuições no projeto. Elucidar o funcionamento da WEB a fim de ajudar na compreensão do escopo do projeto. E, ajudar os cavaleiros a realizarem suas primeiras atividades.
+
+### Reunião gravada
+
+A gravação da reunião está disponível [aqui](https://youtu.be/i2Gg4jFFDIw)
