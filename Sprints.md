@@ -27,9 +27,9 @@
 
 | Issue | Responsável(is) | Entregue |
 | :---: | :-------------: | :------: |
-| [Criar uma rake task para buscar dados da API da RIOT e preencher campeões](https://github.com/Vermelho-Rosas-DS/What-Should-I-Pick/issues/27) | Victor Costa e Iderlan | Em progresso |
-| [Adicionar vínculo entre a model Champion e a model Statistic](https://github.com/Vermelho-Rosas-DS/What-Should-I-Pick/issues/26) | Elias e Caio | Em progresso |
-| [Adicionar o I18n na aplicação](https://github.com/Vermelho-Rosas-DS/What-Should-I-Pick/issues/10) | Gabriel e Pedro | Em progresso |
+| [Criar uma rake task para buscar dados da API da RIOT e preencher campeões](https://github.com/Vermelho-Rosas-DS/What-Should-I-Pick/issues/27) | Victor Costa e Iderlan | Sim |
+| [Adicionar vínculo entre a model Champion e a model Statistic](https://github.com/Vermelho-Rosas-DS/What-Should-I-Pick/issues/26) | Elias e Caio | Sim |
+| [Adicionar o I18n na aplicação](https://github.com/Vermelho-Rosas-DS/What-Should-I-Pick/issues/10) | Gabriel e Pedro | Sim |
 ---
 ### Sprint 3
 
@@ -40,7 +40,9 @@
 #### Issues
 | Issue | Responsável(is) | Entregue |
 | :---: | :-------------: | :------: |
-| | | |
+| (Criar Controller de recomendação)[https://github.com/Vermelho-Rosas-DS/What-Should-I-Pick/issues/34] | Victor Costa e Iderlan | Em progresso |
+| (Criar a Landing page e Footer da aplicação)[https://github.com/Vermelho-Rosas-DS/What-Should-I-Pick/issues/33] | Pedro e Caio | Em progresso |
+| (https://github.com/Vermelho-Rosas-DS/What-Should-I-Pick/issues/32) | Gabriel e Elias | Em progresso |
 ---
 ### ~~Sprint 4~~ (Recesso de Natal)
 
