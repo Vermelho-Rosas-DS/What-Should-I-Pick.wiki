@@ -40,9 +40,9 @@
 #### Issues
 | Issue | Responsável(is) | Entregue |
 | :---: | :-------------: | :------: |
-| (Criar Controller de recomendação)[https://github.com/Vermelho-Rosas-DS/What-Should-I-Pick/issues/34] | Victor Costa e Iderlan | Em progresso |
-| (Criar a Landing page e Footer da aplicação)[https://github.com/Vermelho-Rosas-DS/What-Should-I-Pick/issues/33] | Pedro e Caio | Em progresso |
-| (https://github.com/Vermelho-Rosas-DS/What-Should-I-Pick/issues/32) | Gabriel e Elias | Em progresso |
+| [Criar Controller de recomendação](https://github.com/Vermelho-Rosas-DS/What-Should-I-Pick/issues/34) | Victor Costa e Iderlan | Em progresso |
+| [Criar a Landing page e Footer da aplicação](https://github.com/Vermelho-Rosas-DS/What-Should-I-Pick/issues/33) | Pedro e Caio | Em progresso |
+| [Criar Dropdown para selecionar língua do site](https://github.com/Vermelho-Rosas-DS/What-Should-I-Pick/issues/32) | Gabriel e Elias | Em progresso |
 ---
 ### ~~Sprint 4~~ (Recesso de Natal)
 
